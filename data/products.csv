@@ -1,0 +1,9 @@
+product_id,product_line,buys_industries,size_min,size_max,keywords
+cad,CAD & PLM,"Automotive,Aerospace,Industrial Machinery,Consumer Goods",200,100000,"design,product development,tooling,assembly"
+cae,Simulation (CAE),"Automotive,Aerospace,Energy,Industrial Machinery",500,100000,"structural,thermal,crash,fluid,durability"
+eda,Electronic Design,"Semiconductors,Consumer Electronics,Telecom,Defence",100,50000,"chip,pcb,rf,signal integrity"
+optics,Optical Design,"Defence,Medical Devices,Consumer Electronics,Research",50,20000,"lens,imaging,photonics,illumination"
+gis,Geospatial,"Mining,Utilities,Government,Infrastructure,Logistics",100,100000,"mapping,survey,spatial,asset,terrain"
+mining,Mining Software,"Mining,Metals",200,50000,"ore,pit,drill,geology,reserve"
+am,3D Printing,"Aerospace,Medical Devices,Automotive,Industrial Machinery",50,20000,"additive,prototype,printing,tooling"
+vissim,Visual Simulation,"Defence,Aviation,Government,Training",100,50000,"training,simulator,visual,mission"

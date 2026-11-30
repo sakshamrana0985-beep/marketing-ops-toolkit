@@ -1,0 +1,11 @@
+event,month,city,region,relevant_products
+Aero India,2,Bengaluru,South,"cad,cae,am,vissim"
+Auto Expo,1,New Delhi,North,"cad,cae"
+IMTEX,1,Bengaluru,South,"cad,am"
+DefExpo,3,Pune,West,"optics,vissim,cad"
+Geospatial World,2,Hyderabad,South,"gis"
+Mining Summit,4,Kolkata,East,"mining,gis"
+SemiconIndia,9,Bengaluru,South,"eda"
+India Mobile Congress,10,New Delhi,North,"eda"
+MedTech India,8,Mumbai,West,"am,optics"
+Refining India,11,Vadodara,West,"cae"

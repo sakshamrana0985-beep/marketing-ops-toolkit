@@ -1,0 +1,21 @@
+contact_id,account_id,company_as_written,name,title,phone,email,city,last_event
+C001,A001,Nirvana Aerospace Systems,Rohit Menon,Head of Design Engineering,+91 98450 11001,rohit.menon@example.com,Bengaluru,Aero India
+C002,A001,Nirvana Aerospace Sys.,Deepa Iyer,CAE Manager,+91 98450 11002,deepa.iyer@example.com,Bengaluru,Aero India
+C003,A002,Kaveri Motors Ltd,Suresh Babu,VP Product Development,+91 98840 11003,suresh.babu@example.com,Chennai,Auto Expo
+C004,A002,KAVERI MOTORS,Anitha Raman,Durability Lead,+91 98840 11004,anitha.raman@example.com,Chennai,Auto Expo
+C005,A003,Sindhu Minerals,Prakash Reddy,Mine Planning Head,+91 99490 11005,prakash.reddy@example.com,Hyderabad,Mining Summit
+C006,A004,Ravi Semiconductors Pvt Ltd,Nikhil Sharma,Design Manager,+91 99000 11006,nikhil.sharma@example.com,Bengaluru,SemiconIndia
+C007,A005,Himalaya Power Grid,Vikram Chauhan,GIS Lead,+91 98110 11007,vikram.chauhan@example.com,New Delhi,Geospatial World
+C008,A006,Arjun Defence Optics,Meera Joshi,Optics Design Head,+91 98220 11008,meera.joshi@example.com,Pune,DefExpo
+C009,A007,Meghna Infra,Sanjib Das,Survey Manager,+91 98300 11009,sanjib.das@example.com,Kolkata,Geospatial World
+C010,A008,Tapti Industrial Mach.,Hiren Patel,Engineering Head,+91 97250 11010,hiren.patel@example.com,Ahmedabad,IMTEX
+C011,A009,Konark Medical Devices,Ritu Mohanty,R&D Lead,+91 94370 11011,ritu.mohanty@example.com,Bhubaneswar,MedTech India
+C012,A010,Vaayu Aviation Training,Arun Kumar,Simulation Head,+91 99490 11012,arun.kumar@example.com,Hyderabad,Aero India
+C013,A011,Godavari Steel Ltd,Bimal Rout,Mining Systems Manager,+91 93370 11013,bimal.rout@example.com,Visakhapatnam,Mining Summit
+C014,A012,Chenab Telecom Labs,Farah Khan,RF Lead,+91 99100 11014,farah.khan@example.com,Gurugram,India Mobile Congress
+C015,A013,Saraswati Consumer Elec,Gaurav Sethi,Product Engineering Head,+91 98180 11015,gaurav.sethi@example.com,Noida,India Mobile Congress
+C016,A014,Narmada Energy,Kiran Desai,Process Simulation Lead,+91 98240 11016,kiran.desai@example.com,Vadodara,Refining India
+C017,A015,Pushkar Survey Services,Mahesh Singh,Director,+91 94140 11017,mahesh.singh@example.com,Jaipur,Geospatial World
+C018,A016,Bhima Auto Components,Pooja Kulkarni,CAE Engineer,+91 98500 11018,pooja.kulkarni@example.com,Pune,Auto Expo
+C019,A019,Mandovi Shipyard,Carlos Fernandes,Design Head,+91 98230 11019,carlos.fernandes@example.com,Panaji,DefExpo
+C020,A020,Teesta Mining Corp.,Nabam Tagi,Geology Manager,+91 94360 11020,nabam.tagi@example.com,Guwahati,Mining Summit

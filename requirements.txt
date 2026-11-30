@@ -1,0 +1,4 @@
+# Only LeadLens's interface needs anything installed.
+# Every other tool, and the whole test suite, runs on the standard library.
+streamlit>=1.30
+pytest>=7.0

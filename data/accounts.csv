@@ -1,0 +1,23 @@
+account_id,company,industry,employees,city,region,description,annual_value_inr
+A001,Nirvana Aerospace Systems,Aerospace,2400,Bengaluru,South,Airframe structures and assembly tooling for regional aircraft,4200000
+A002,Kaveri Motors,Automotive,8800,Chennai,South,Passenger vehicle design and crash durability programmes,6100000
+A003,Sindhu Minerals,Mining,1600,Hyderabad,South,Open pit iron ore extraction and reserve planning,2800000
+A004,Ravi Semiconductors,Semiconductors,900,Bengaluru,South,Mixed signal chip design and PCB layout for automotive,3500000
+A005,Himalaya Power Grid,Utilities,12000,New Delhi,North,Transmission asset mapping and corridor survey,5400000
+A006,Arjun Defence Optics,Defence,650,Pune,West,Thermal imaging and lens assemblies for land systems,3100000
+A007,Meghna Infra Projects,Infrastructure,4300,Kolkata,East,Highway corridor survey and terrain modelling,2200000
+A008,Tapti Industrial Machinery,Industrial Machinery,3100,Ahmedabad,West,Heavy machinery design and tooling,2600000
+A009,Konark Medical Devices,Medical Devices,420,Bhubaneswar,East,Orthopaedic implant design and additive prototyping,1900000
+A010,Vaayu Aviation Training,Aviation,780,Hyderabad,South,Flight simulator visual systems and mission training,2400000
+A011,Godavari Steel,Metals,9500,Visakhapatnam,East,Integrated steel plant with captive mining,4800000
+A012,Chenab Telecom Labs,Telecom,1400,Gurugram,North,RF front end and signal integrity validation,2900000
+A013,Saraswati Consumer Electronics,Consumer Electronics,5200,Noida,North,Handset and wearable product development,3300000
+A014,Narmada Energy,Energy,6700,Vadodara,West,Refinery thermal and fluid analysis,3900000
+A015,Pushkar Survey Services,Government,310,Jaipur,North,State land records and cadastral mapping,1200000
+A016,Bhima Auto Components,Automotive,2100,Pune,West,Tier one component design and validation,2300000
+A017,Chilika Logistics,Logistics,1800,Kolkata,East,Fleet routing and warehouse spatial planning,1500000
+A018,Agastya Research Institute,Research,520,Bengaluru,South,Photonics and illumination research programmes,1100000
+A019,Mandovi Shipyard,Defence,3400,Panaji,West,Naval platform design and mission systems,4100000
+A020,Teesta Mining Corp,Mining,2700,Guwahati,East,Coal reserve estimation and drill planning,3000000
+A021,Deccan Engineering Services,Consulting,140,Nagpur,West,General engineering consultancy across several sectors,800000
+A022,Satpura Holdings,Diversified,3600,Indore,West,Holding company with interests in several industries,1700000
