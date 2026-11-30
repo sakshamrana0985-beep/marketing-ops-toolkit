@@ -33,9 +33,10 @@ run at work; the data is not.
 | [content_planner](content_planner/) | Sixteen posts a month is sixteen decisions, and deciding takes longer than writing. |
 | [whitespace](whitespace/) | Every customer already buys one thing and does not know about the other seven. |
 
-An eighth tool, LeadPulse, turns a business card photographed at a stall into
-a routed lead with the first email drafted. It is a Next.js and Supabase app
-rather than Python, so it is not in this repository.
+An eighth tool, booth2lead, turns a business card photographed at a stall
+into a routed lead with the first email drafted. It started as a fix for our
+own stall, and I am now building it out as a product. It is a Next.js and
+Supabase app rather than Python, so it is not in this repository.
 
 ## Running it
 
