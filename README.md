@@ -1,7 +1,14 @@
 # Marketing ops toolkit
 
-Eight small tools I built because a piece of marketing work was costing us
-time or money and waiting a quarter for budget was not going to fix it.
+Seven small tools I built because a piece of marketing work was costing us
+time or money and waiting a quarter for budget was not going to fix it, plus
+one that came later.
+
+The eighth, `spend_decision`, is newer than the rest and did not run at work
+in this form. The arithmetic behind it already sat inside the event go/no-go
+and channel cost tools; this pulls it out, generalises it and puts the
+standard vocabulary on it. It is here because the reasoning is the same and
+the write-up is worth more than the two copies were.
 
 I run marketing for a company selling engineering software in India: eight
 product lines, eleven offices, four regions, sales and technical teams in
