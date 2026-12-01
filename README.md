@@ -1,6 +1,6 @@
 # Marketing ops toolkit
 
-Seven small tools I built because a piece of marketing work was costing us
+Eight small tools I built because a piece of marketing work was costing us
 time or money and waiting a quarter for budget was not going to fix it.
 
 I run marketing for a company selling engineering software in India: eight
@@ -32,6 +32,7 @@ run at work; the data is not.
 | [signal_digest](signal_digest/) | A list of account names is not a reason to call. |
 | [content_planner](content_planner/) | Sixteen posts a month is sixteen decisions, and deciding takes longer than writing. |
 | [whitespace](whitespace/) | Every customer already buys one thing and does not know about the other seven. |
+| [spend_decision](spend_decision/) | Budget goes to whoever argues hardest unless someone puts the numbers on the table. |
 
 An eighth tool, booth2lead, turns a business card photographed at a stall
 into a routed lead with the first email drafted. It started as a fix for our
@@ -52,6 +53,7 @@ python3 channel_cost/cost.py          # cost per meeting across channels
 python3 signal_digest/digest.py       # Monday digest per rep
 python3 content_planner/planner.py    # a month of posts
 python3 whitespace/whitespace.py      # cross sell and stale accounts
+python3 spend_decision/channel.py     # CAC, payback and breakeven by channel
 python3 leadlens/search.py "Aero India"
 
 pip install -r requirements.txt       # only needed for the next one
@@ -64,10 +66,11 @@ streamlit run leadlens/app.py
 python3 -m pytest tests -q
 ```
 
-The tests cover the three places where being wrong costs something real: the
+The tests cover the places where being wrong costs something real: the
 company name matcher must not merge two customers by accident, the router
-must not let company size override industry, and the event model's
-arithmetic has to hold.
+must not let company size override industry, and the event and spend models'
+arithmetic has to hold — including that a thin margin can sink a deal that
+looks big, and that one win is never enough to rank a channel on.
 
 ## What these tools deliberately do not do
 

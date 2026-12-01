@@ -1,0 +1,9 @@
+product_line,avg_deal_inr,gross_margin_pct,annual_renewal_pct,sales_cycle_months
+CAD & PLM,4200000,28,85,5
+Simulation (CAE),6100000,25,88,7
+Electronic Design,3500000,30,82,6
+Optical Design,1900000,35,80,4
+Geospatial,2800000,32,86,5
+Mining Software,3000000,30,84,6
+3D Printing,1400000,38,70,3
+Visual Simulation,2400000,33,78,5
