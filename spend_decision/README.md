@@ -13,9 +13,7 @@ decides nothing. Everything in `economics.py` works on what we keep.
 
 **How it works.** `economics.py` holds the arithmetic: CAC, payback, lifetime
 value, breakeven. `channel.py` runs every channel we spend on through it and
-ranks them. `inhouse_vs_agency.py` points the same question at me: what does
-doing this in-house with tooling cost against an agency retainer, and what
-would the agency have to charge for it to be close.
+ranks them.
 
 ## Three judgement calls worth more than the formulas
 
@@ -34,16 +32,12 @@ That is arithmetic, not good marketing. The binding constraint in this
 business is whether a channel produces wins at all, and how reliably. The
 model's main use was telling me which question to stop asking.
 
-**Where it stops.** It does not count that my time has a ceiling and an
-agency's does not. If the scope doubles, an agency bills more and carries on;
-I cannot. The comparison says so out loud rather than quietly winning the
-argument.
+**Where it stops.** It ranks and it explains, it does not decide. A channel
+that looks poor on these numbers can still be the only way to reach a
+particular buyer, and the model has no way of knowing that. The numbers are
+there to make the argument better, not to end it.
 
 ```bash
 python3 spend_decision/channel.py
-python3 spend_decision/inhouse_vs_agency.py
 python3 -m pytest tests/test_spend_model.py -q
 ```
-
-The numbers in `inhouse_vs_agency.py` are placeholders. Put your own in
-before using it anywhere that matters.
